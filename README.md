@@ -10,3 +10,9 @@ python todo.py
 ```
 
 Then choose an option from the menu.
+
+## Tests
+
+```
+python -m unittest -v
+```
