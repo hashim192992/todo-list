@@ -1,4 +1,4 @@
-# To-Do List
+# To-Do List - Unit 3 Project
 
 A small command-line to-do list written in Python.
 You can add tasks, mark them as done and show the list.
